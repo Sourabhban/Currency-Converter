@@ -1,15 +1,15 @@
-# Currency-Converter
-A modern currency converter web app featuring animated money graphics, live exchange rates, and a clean, responsive design. Perfect for learning and showcasing frontend skills.# Currency Converter
+# Currency Converter
 
-A simple web app for converting currencies with interactive UI.
-- Live exchange rates
-- Stylish, responsive design
-- Easy to use
+Converts an amount between 9 currencies (USD, EUR, GBP, INR, JPY, AUD, CAD, CHF and CNY) using exchange rates from
+exchangerate-api.com.
 
-## How to Use
-1. Enter amount and select currencies.
-2. Click convert!
+Live: https://sourabhban.github.io/Currency-Converter/
 
-## Technologies
-HTML, CSS, JavaScript
+## How to use
 
+1. Enter the amount and select the two currencies. The result updates automatically.
+2. Use the swap button to reverse the currencies.
+
+## Tech used
+
+HTML, CSS, JavaScript (Fetch API)
